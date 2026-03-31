@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendez-vous - Hôpital de Tengandogo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Hôpital de Tengandogo</h1></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="inscription.html">S'enregistrer</a></li>
+            <li><a href="rendezvous.html">Prendre Rendez-vous</a></li>
+            <li><a href="tarifs.html">Nos Tarifs</a></li>
+            <li><a href="commentaires.html">Vos Recommandations</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Prendre un rendez-vous médical</h2>
+        <form action="#" method="POST">
+            <label for="patient-id">Identifiant patient (ou Nom complet) :</label>
+            <input type="text" id="patient-id" name="patient-id" required>
+
+            <label for="service">Service demandé :</label>
+            <select id="service" name="service" required>
+                <option value="">-- Sélectionnez un service --</option>
+                <option value="cardiologie">Cardiologie</option>
+                <option value="pediatrie">Pédiatrie</option>
+                <option value="maternite">Maternité / Gynécologie</option>
+                <option value="chirurgie">Chirurgie générale</option>
+                <option value="ophtalmologie">Ophtalmologie</option>
+            </select>
+
+            <label for="date">Date souhaitée :</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="heure">Heure souhaitée :</label>
+            <input type="time" id="heure" name="heure" required>
+
+            <button type="submit">Confirmer le rendez-vous</button>
+        </form>
+    </main>
+    <footer><p>&copy; 2026 Hôpital de Tengandogo.</p></footer>
+</body>
+</html>

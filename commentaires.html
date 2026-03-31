@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commentaires - Hôpital de Tengandogo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Hôpital de Tengandogo</h1></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="inscription.html">S'enregistrer</a></li>
+            <li><a href="rendezvous.html">Prendre Rendez-vous</a></li>
+            <li><a href="tarifs.html">Nos Tarifs</a></li>
+            <li><a href="commentaires.html">Vos Recommandations</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Boîte à suggestions et commentaires</h2>
+        <p>Aidez-nous à améliorer nos services et ce site web en nous laissant vos recommandations.</p>
+        
+        <form action="#" method="POST">
+            <label for="nom-avis">Votre Nom (Optionnel) :</label>
+            <input type="text" id="nom-avis" name="nom-avis">
+
+            <label for="sujet">Sujet de votre recommandation :</label>
+            <select id="sujet" name="sujet">
+                <option value="amelioration-site">Amélioration du site web</option>
+                <option value="accueil">Qualité de l'accueil</option>
+                <option value="soins">Qualité des soins</option>
+                <option value="autre">Autre</option>
+            </select>
+
+            <label for="message">Votre message :</label>
+            <textarea id="message" name="message" rows="6" placeholder="Écrivez vos suggestions ici..." required></textarea>
+
+            <button type="submit">Envoyer mon avis</button>
+        </form>
+    </main>
+    <footer><p>&copy; 2026 Hôpital de Tengandogo....JOJO POSE</p></footer>
+</body>
+</html>
